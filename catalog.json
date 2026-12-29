@@ -20,10 +20,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Stamina",
     "date": "2023-07-15",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/"
   },
   {
     "id": "ta-bx-03",
@@ -32,10 +34,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Stamina",
     "date": "2023-07-15",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-wizard-arrow-4-80b/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-wizard-arrow-4-80b/"
   },
   {
     "id": "ta-bx-04",
@@ -44,10 +48,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "2023-07-15",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-knight-shield-3-80n/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-knight-shield-3-80n/"
   },
   {
     "id": "ta-bx-05",
@@ -56,10 +62,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Stamina",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-wizard-arrow-4-80b/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wizard-arrow-4-80b/"
   },
   {
     "id": "ta-bx-06",
@@ -68,10 +76,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-knight-shield-3-80n/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-knight-shield-3-80n/"
   },
   {
     "id": "ta-bx-07",
@@ -152,10 +162,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-knight-lance-4-80hn/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-knight-lance-4-80hn/"
   },
   {
     "id": "ta-bx-14",
@@ -176,10 +188,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-leon-claw-5-60p/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-leon-claw-5-60p/"
   },
   {
     "id": "ta-bx-16",
@@ -224,10 +238,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-rhino-horn-3-80s/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-rhino-horn-3-80s/"
   },
   {
     "id": "ta-bx-20",
@@ -272,10 +288,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "2023-12-27",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-phoenix-wing-9-60gf/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-phoenix-wing-9-60gf/"
   },
   {
     "id": "ta-bx-24",
@@ -308,10 +326,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-unicorn-sting-5-60gp/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-unicorn-sting-5-60gp/"
   },
   {
     "id": "ta-bx-27",
@@ -392,10 +412,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-weiss-tiger-3-60u/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-weiss-tiger-3-60u/"
   },
   {
     "id": "ta-bx-34",
@@ -404,10 +426,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "2024-07-13",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": "https://japan-figure.com/cdn/shop/files/Beyblade-X-Bx34-Starter-Cobalt-Dragoon-260C-4904810914563-0.jpg?v=1722852483"
+    "image": "https://japan-figure.com/cdn/shop/files/Beyblade-X-Bx34-Starter-Cobalt-Dragoon-260C-4904810914563-0.jpg?v=1722852483",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-cobalt-dragoon-2-60c/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-cobalt-dragoon-2-60c/"
   },
   {
     "id": "ta-bx-35",
@@ -452,10 +476,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-crimson-garuda-4-70tp/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-crimson-garuda-4-70tp/"
   },
   {
     "id": "ta-bx-39",
@@ -524,10 +550,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-tricera-press-m-85bs/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-tricera-press-m-85bs/"
   },
   {
     "id": "ta-bx-45",
@@ -536,10 +564,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-samurai-calibur-6-70m/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-samurai-calibur-6-70m/"
   },
   {
     "id": "ta-bx-46",
@@ -584,10 +614,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-dran-strike-4-50ff/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-strike-4-50ff/"
   },
   {
     "id": "ta-bx-50",
@@ -620,10 +652,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/luster-dragoon-6-60lc/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/luster-dragoon-6-60lc/"
   },
   {
     "id": "ta-bx-53",
@@ -644,10 +678,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "2026-11-21",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/sieg-superion-0-70lp/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/sieg-superion-0-70lp/"
   },
   {
     "id": "ta-bx-55",
@@ -692,10 +728,12 @@
     "brand": "Takara Tomy",
     "line": "UX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-dran-buster-1-60a/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-buster-1-60a/"
   },
   {
     "id": "ta-ux-02",
@@ -704,10 +742,12 @@
     "brand": "Takara Tomy",
     "line": "UX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "type_source": "https://beycommunity.com/pt/x/products/starter-hells-hammer-3-70h/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-hammer-3-70h/"
   },
   {
     "id": "ta-ux-03",
