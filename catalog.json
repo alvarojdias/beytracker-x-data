@@ -2597,13 +2597,14 @@
     "brand": "Hasbro",
     "line": "Basic Line",
     "category": "Starter",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/soar-phoenix/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/soar-phoenix/",
     "product_type": "Beyblade",
-    "product_format": "Starter"
+    "product_format": "Starter",
+    "type_source": "https://beycommunity.com/pt/x/products/soar-phoenix/"
   },
   {
     "id": "hb-f9588",
@@ -2632,7 +2633,7 @@
     "source": "https://beycommunity.com/pt/x/products/knifeshinobi-keelshark/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/knifeshinobi-keelshark/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2647,7 +2648,7 @@
     "source": "https://beycommunity.com/pt/x/products/chainincendio-arrowwizard/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/chainincendio-arrowwizard/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2662,7 +2663,7 @@
     "source": "https://beycommunity.com/pt/x/products/tail-viper/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/tail-viper/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2677,7 +2678,7 @@
     "source": "https://beycommunity.com/pt/x/products/yellkong-helmknight/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/yellkong-helmknight/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2692,7 +2693,7 @@
     "source": "https://beycommunity.com/pt/x/products/bite-croc-sting-unicorn/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/bite-croc-sting-unicorn/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2707,7 +2708,7 @@
     "source": "https://beycommunity.com/pt/x/products/gale-wyvern-tail-viper/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/gale-wyvern-tail-viper/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2752,7 +2753,7 @@
     "source": "https://beycommunity.com/pt/x/products/cobalt-dragoon-deluxe-string-launcher-set/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/cobalt-dragoon-deluxe-string-launcher-set/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Starter"
   },
   {
@@ -2767,7 +2768,7 @@
     "source": "https://beycommunity.com/pt/x/products/beat-tyranno-knife-shinobi/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/beat-tyranno-knife-shinobi/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2782,7 +2783,7 @@
     "source": "https://beycommunity.com/pt/x/products/gale-wyvern-sword-dran/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/gale-wyvern-sword-dran/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2797,7 +2798,7 @@
     "source": "https://beycommunity.com/pt/x/products/cowl-sphinx-crest-leon/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/cowl-sphinx-crest-leon/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2812,7 +2813,7 @@
     "source": "https://beycommunity.com/pt/x/products/gill-shark-pearl-tiger/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/gill-shark-pearl-tiger/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2827,7 +2828,7 @@
     "source": "https://beycommunity.com/pt/x/products/circle-ghost-chain-incendio/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/circle-ghost-chain-incendio/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2842,7 +2843,7 @@
     "source": "https://beycommunity.com/pt/x/products/tackle-goat/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/tackle-goat/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Booster"
   },
   {
@@ -2902,7 +2903,7 @@
     "source": "https://beycommunity.com/pt/x/products/bite-croc-deluxe-string-launcher-set/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/bite-croc-deluxe-string-launcher-set/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Starter"
   },
   {
@@ -2932,7 +2933,7 @@
     "source": "https://beycommunity.com/pt/x/products/victory-grip-launcher-set/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/victory-grip-launcher-set/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Starter"
   },
   {
@@ -3037,7 +3038,7 @@
     "source": "https://beycommunity.com/pt/x/products/meteoroid-dragoon-deluxe-string-launcher-set/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/meteoroid-dragoon-deluxe-string-launcher-set/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Starter"
   },
   {
@@ -3067,7 +3068,7 @@
     "source": "https://beycommunity.com/pt/x/products/clip-rip-launcher-set/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/clip-rip-launcher-set/",
-    "product_type": "Review",
+    "product_type": "Set",
     "product_format": "Starter"
   },
   {
@@ -3107,13 +3108,15 @@
     "brand": "Hasbro",
     "line": "X Over Project",
     "category": "Booster",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/",
-    "image": "",
+    "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/F9584-3.jpg?width=96&quality=75",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/",
     "product_type": "Beyblade",
-    "product_format": "Booster"
+    "product_format": "Booster",
+    "type_source": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/",
+    "image_source": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/"
   },
   {
     "id": "hb-f9585",
@@ -3122,13 +3125,14 @@
     "brand": "Hasbro",
     "line": "X Over Project",
     "category": "Booster",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/dranzer-spiral-green-version/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-green-version/",
     "product_type": "Beyblade",
-    "product_format": "Booster"
+    "product_format": "Booster",
+    "type_source": "https://beycommunity.com/pt/x/products/dranzer-spiral-green-version/"
   },
   {
     "id": "hb-g1842",
@@ -3137,13 +3141,14 @@
     "brand": "Hasbro",
     "line": "X Over Project",
     "category": "Starter",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/dranzer-spiral-3-80t-blue-version-hasbro/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-3-80t-blue-version-hasbro/",
     "product_type": "Beyblade",
-    "product_format": "Starter"
+    "product_format": "Starter",
+    "type_source": "https://beycommunity.com/pt/x/products/dranzer-spiral-3-80t-blue-version-hasbro/"
   },
   {
     "id": "hb-g1843",
@@ -3152,13 +3157,14 @@
     "brand": "Hasbro",
     "line": "X Over Project",
     "category": "Booster",
-    "type": "Por confirmar",
+    "type": "Balance",
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/driger-slash-4-80p-hasbro/",
     "image": "",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/driger-slash-4-80p-hasbro/",
     "product_type": "Beyblade",
-    "product_format": "Booster"
+    "product_format": "Booster",
+    "type_source": "https://beycommunity.com/pt/x/products/driger-slash-4-80p-hasbro/"
   },
   {
     "id": "hb-g2218",
@@ -3167,13 +3173,15 @@
     "brand": "Hasbro",
     "line": "X Over Project",
     "category": "Booster",
-    "type": "Por confirmar",
+    "type": "Defense",
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/",
-    "image": "",
+    "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/G2218-3.jpg?width=96&quality=75",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/",
     "product_type": "Beyblade",
-    "product_format": "Booster"
+    "product_format": "Booster",
+    "type_source": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/",
+    "image_source": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/"
   },
   {
     "id": "hb-f9589",
