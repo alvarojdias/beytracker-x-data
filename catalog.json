@@ -11,7 +11,9 @@
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
     "image": "https://japanwithlovestore.com/cdn/shop/files/Takara-Tomy-Beyblade-X-Beyblade-X-Bx01-Starter-Dran-Sword-360F-4904810910381-1.jpg?v=1717056881&width=1100",
     "type_source": "https://beyblade.fandom.com/wiki/DranSword_3-60F",
-    "wiki_url": "https://beyblade.fandom.com/wiki/DranSword_3-60F"
+    "wiki_url": "https://beyblade.fandom.com/wiki/DranSword_3-60F",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ta-bx-02",
@@ -27,7 +29,9 @@
     "type_source": "https://beyblade.fandom.com/wiki/HellsScythe_4-60T",
     "image_source": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/",
     "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/",
-    "package_image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-BX-02-Beyblade-Shop.jpg?v=1686494980&width=3840&quality=75"
+    "package_image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-BX-02-Beyblade-Shop.jpg?v=1686494980&width=3840&quality=75",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-03",
@@ -42,7 +46,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-BX-03-Beyblade-Shop.jpg?v=1696968592&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-wizard-arrow-4-80b/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-wizard-arrow-4-80b/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-wizard-arrow-4-80b/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-wizard-arrow-4-80b/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-04",
@@ -57,7 +63,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-BX-04-Beyblade-Shop.jpg?v=1686496291&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-knight-shield-3-80n/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-knight-shield-3-80n/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-knight-shield-3-80n/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-knight-shield-3-80n/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-05",
@@ -72,7 +80,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Wizard-Arrow-BX05-Beyblade-Shop.jpg?v=1697058305&width=640&quality=75",
     "image_source": "https://beycommunity.com/pt/x/products/booster-wizard-arrow-4-80b/",
     "type_source": "https://beycommunity.com/pt/x/products/booster-wizard-arrow-4-80b/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wizard-arrow-4-80b/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wizard-arrow-4-80b/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-06",
@@ -87,7 +97,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/BX-06-Beyblade-Shop.jpg?v=1686497665&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-knight-shield-3-80n/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-knight-shield-3-80n/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-knight-shield-3-80n/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-knight-shield-3-80n/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-07",
@@ -99,7 +111,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-08",
@@ -111,7 +125,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-09",
@@ -123,7 +139,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-10",
@@ -135,7 +153,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Stadium",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-11",
@@ -147,7 +167,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-12",
@@ -159,7 +181,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-13",
@@ -174,7 +198,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/BX-13-Beyblade-Shop.jpg?v=1690358915&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-knight-lance-4-80hn/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-knight-lance-4-80hn/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-knight-lance-4-80hn/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-knight-lance-4-80hn/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-14",
@@ -186,7 +212,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-15",
@@ -201,7 +229,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/BX-15-Beyblade-Shop.jpg?v=1696772293&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-leon-claw-5-60p/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-leon-claw-5-60p/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-leon-claw-5-60p/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-leon-claw-5-60p/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-16",
@@ -213,7 +243,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-17",
@@ -225,7 +257,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-18",
@@ -237,7 +271,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-19",
@@ -252,7 +288,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Rhino-Horn-3-80S-Beyblade-Shop.jpg?v=1697746181&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-rhino-horn-3-80s/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-rhino-horn-3-80s/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-rhino-horn-3-80s/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-rhino-horn-3-80s/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-20",
@@ -264,7 +302,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-21",
@@ -276,7 +316,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-22",
@@ -288,7 +330,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-23",
@@ -303,7 +347,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Phoenix-Wing-9-60GF-Beyblade-Shop.jpg?v=1703107153&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-phoenix-wing-9-60gf/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-phoenix-wing-9-60gf/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-phoenix-wing-9-60gf/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-phoenix-wing-9-60gf/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-24",
@@ -315,7 +361,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-25",
@@ -327,7 +375,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-26",
@@ -342,7 +392,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Unicorn-Sting-5-60GP-Beyblade-Shop.png?v=1705585760&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-unicorn-sting-5-60gp/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-unicorn-sting-5-60gp/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-unicorn-sting-5-60gp/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-unicorn-sting-5-60gp/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-27",
@@ -354,7 +406,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-28",
@@ -366,7 +420,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-29",
@@ -378,7 +434,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-30",
@@ -390,7 +448,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-31",
@@ -402,7 +462,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-32",
@@ -414,7 +476,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Stadium",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-33",
@@ -429,7 +493,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Weiss-Tiger-3-60U-Beyblade-Shop.jpg?v=1718719679&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-weiss-tiger-3-60u/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-weiss-tiger-3-60u/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-weiss-tiger-3-60u/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-weiss-tiger-3-60u/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-34",
@@ -443,7 +509,9 @@
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
     "image": "https://japan-figure.com/cdn/shop/files/Beyblade-X-Bx34-Starter-Cobalt-Dragoon-260C-4904810914563-0.jpg?v=1722852483",
     "type_source": "https://beycommunity.com/pt/x/products/starter-cobalt-dragoon-2-60c/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-cobalt-dragoon-2-60c/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-cobalt-dragoon-2-60c/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-35",
@@ -455,7 +523,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-36",
@@ -467,7 +537,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-37",
@@ -479,7 +551,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Stadium",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-38",
@@ -494,7 +568,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Crimson-Garuda-4-70TP-Beyblade-Shop.jpg?v=1730047821&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-crimson-garuda-4-70tp/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-crimson-garuda-4-70tp/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-crimson-garuda-4-70tp/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-crimson-garuda-4-70tp/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-39",
@@ -506,7 +582,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-40",
@@ -518,7 +596,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-41",
@@ -530,7 +610,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-42",
@@ -542,7 +624,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-43",
@@ -554,7 +638,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-44",
@@ -569,7 +655,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Tricera-Press-M-85BS-Beybkade-Shop.png?v=1747297734&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-tricera-press-m-85bs/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-tricera-press-m-85bs/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-tricera-press-m-85bs/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-tricera-press-m-85bs/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-45",
@@ -584,7 +672,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Samurai-Calibur-Beyblade-Shop.jpg?v=1752841885&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-samurai-calibur-6-70m/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-samurai-calibur-6-70m/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-samurai-calibur-6-70m/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-samurai-calibur-6-70m/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-bx-46",
@@ -596,7 +686,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-47",
@@ -608,7 +700,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-48",
@@ -620,7 +714,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-49",
@@ -635,7 +731,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Dran-Strike-4-50FF-Beyblade-Toys.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-dran-strike-4-50ff/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-dran-strike-4-50ff/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-strike-4-50ff/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-strike-4-50ff/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-bx-50",
@@ -647,7 +745,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-51",
@@ -659,7 +759,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-52",
@@ -674,7 +776,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/BX-52-1.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/luster-dragoon-6-60lc/",
     "image_source": "https://beycommunity.com/pt/x/products/luster-dragoon-6-60lc/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/luster-dragoon-6-60lc/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/luster-dragoon-6-60lc/",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ta-bx-53",
@@ -686,7 +790,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-bx-54",
@@ -701,7 +807,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/BX-54-1.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/sieg-superion-0-70lp/",
     "image_source": "https://beycommunity.com/pt/x/products/sieg-superion-0-70lp/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/sieg-superion-0-70lp/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/sieg-superion-0-70lp/",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ta-bx-55",
@@ -713,7 +821,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-bx-56",
@@ -725,7 +835,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "ta-bx-57",
@@ -737,7 +849,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Accessory",
+    "product_format": "Individual"
   },
   {
     "id": "ta-ux-01",
@@ -752,7 +866,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/UX-01-Beyblade-Shop.png?v=1711229658&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-dran-buster-1-60a/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-dran-buster-1-60a/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-buster-1-60a/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-buster-1-60a/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-02",
@@ -767,7 +883,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/UX-02-Beyblade-Shop.png?v=1711233659&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-hells-hammer-3-70h/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-hells-hammer-3-70h/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-hammer-3-70h/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-hammer-3-70h/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-03",
@@ -783,7 +901,9 @@
     "type_source": "https://beycommunity.com/pt/x/products/booster-wizard-rod-5-70db/",
     "package_image": "https://theportal0.com/cdn/shop/files/UX-03_1024x1024.png?v=1711693307",
     "image_source": "https://beycommunity.com/pt/x/products/booster-wizard-rod-5-70db/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wizard-rod-5-70db/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wizard-rod-5-70db/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-ux-04",
@@ -795,7 +915,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-ux-05",
@@ -807,7 +929,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-ux-06",
@@ -822,7 +946,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Leon-Crest-Beyblade-Shop.jpg?v=1722461971&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-leon-crest-7-60gn/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-leon-crest-7-60gn/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-leon-crest-7-60gn/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-leon-crest-7-60gn/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-ux-07",
@@ -834,7 +960,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-ux-08",
@@ -850,7 +978,9 @@
     "type_source": "https://beycommunity.com/pt/x/products/starter-silver-wolf-3-80fb/",
     "package_image": "https://m.media-amazon.com/images/I/61ms17dm4vL._AC_SX679_.jpg",
     "image_source": "https://beycommunity.com/pt/x/products/starter-silver-wolf-3-80fb/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-silver-wolf-3-80fb/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-silver-wolf-3-80fb/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-09",
@@ -865,7 +995,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Samurai-Saber-UX-09-Beyblade-Shop.png?v=1730045914&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-samurai-saber-2-70l/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-samurai-saber-2-70l/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-samurai-saber-2-70l/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-samurai-saber-2-70l/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-10",
@@ -877,7 +1009,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-ux-11",
@@ -892,7 +1026,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Impact-Drake-9-60LR-Beyblade-Shop.jpg?v=1732664546&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-impact-drake-9-60lr/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-impact-drake-9-60lr/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-impact-drake-9-60lr/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-impact-drake-9-60lr/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-12",
@@ -904,7 +1040,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-ux-13",
@@ -919,7 +1057,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Golem-Rock-Beyblade-Shop.jpg?v=1736887559&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-golem-rock-1-60un/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-golem-rock-1-60un/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-golem-rock-1-60un/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-golem-rock-1-60un/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-ux-14",
@@ -934,7 +1074,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Scorpio-Spear-0-70Z-Beyblade-Shop.jpg?v=1745249410&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-scorpio-spear-0-70z/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-scorpio-spear-0-70z/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-scorpio-spear-0-70z/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-scorpio-spear-0-70z/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-15",
@@ -946,7 +1088,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-ux-16",
@@ -958,7 +1102,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-ux-17",
@@ -973,7 +1119,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Meteor-Dragoon-UX-17-Beyblade-Toys.png?v=1763061802&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-meteor-dragoon-3-70j/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-meteor-dragoon-3-70j/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-meteor-dragoon-3-70j/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-meteor-dragoon-3-70j/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-18",
@@ -985,7 +1133,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-ux-19",
@@ -1000,7 +1150,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Bullet-Griffon-H-Beyblade-Toys.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-bullet-griffon-h/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-bullet-griffon-h/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-bullet-griffon-h/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-bullet-griffon-h/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-ux-20",
@@ -1015,7 +1167,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/UX-20-1.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/glory-valkyrie-lf/",
     "image_source": "https://beycommunity.com/pt/x/products/glory-valkyrie-lf/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/glory-valkyrie-lf/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/glory-valkyrie-lf/",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ta-ux-21",
@@ -1027,7 +1181,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-ux-22",
@@ -1042,7 +1198,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/UX-22-2.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/vanish-lucifer-ww/",
     "image_source": "https://beycommunity.com/pt/x/products/vanish-lucifer-ww/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/vanish-lucifer-ww/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/vanish-lucifer-ww/",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ta-cx-01",
@@ -1057,7 +1215,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Dran-Brave-CX01-Beyblade-Shop.jpg?v=1739656040&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-dran-brave-s6-60v/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-dran-brave-s6-60v/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-brave-s6-60v/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-dran-brave-s6-60v/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-02",
@@ -1072,7 +1232,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Wizard-Arc-CX02-Beyblade-Shop.jpg?v=1739657144&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-wizard-arc-r4-55lo/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-wizard-arc-r4-55lo/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-wizard-arc-r4-55lo/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-wizard-arc-r4-55lo/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-03",
@@ -1087,7 +1249,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Perseus-Dark-CX03-Beyblade-Shop.jpg?v=1739657532&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-perseus-dark-b6-80w/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-perseus-dark-b6-80w/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-perseus-dark-b6-80w/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-perseus-dark-b6-80w/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-04",
@@ -1099,7 +1263,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-cx-05",
@@ -1111,7 +1277,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-cx-06",
@@ -1123,7 +1291,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-cx-07",
@@ -1138,7 +1308,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Pegasus-Blast-ATr-Beyblade-Shop.jpg?v=1749800775&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-pegasus-blast-atr/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-pegasus-blast-atr/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-pegasus-blast-atr/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-pegasus-blast-atr/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-08",
@@ -1150,7 +1322,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-cx-09",
@@ -1165,7 +1339,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Sol-Eclipse-CX-09-Beyblade-Shop.jpg?v=1754931040&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-sol-eclipse-d5-70tk/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-sol-eclipse-d5-70tk/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-sol-eclipse-d5-70tk/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-sol-eclipse-d5-70tk/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-10",
@@ -1180,7 +1356,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Wolf-Hunt-F0-60DB-Beyblade-Toys.png?v=1760480748&width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-wolf-hunt-f0-60db/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-wolf-hunt-f0-60db/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wolf-hunt-f0-60db/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-wolf-hunt-f0-60db/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-cx-11",
@@ -1192,7 +1370,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-cx-12",
@@ -1207,7 +1387,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Phoenix-Flare-Z9-80WW-Beyblade-Shop.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-phoenix-flare-z9-80ww/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-phoenix-flare-z9-80ww/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-phoenix-flare-z9-80ww/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-phoenix-flare-z9-80ww/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-cx-13",
@@ -1222,7 +1404,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-X-CX-13-Beyblade-Shop.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-bahamut-blitz-bk1-50i/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-bahamut-blitz-bk1-50i/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-bahamut-blitz-bk1-50i/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-bahamut-blitz-bk1-50i/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-14",
@@ -1237,7 +1421,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-X-CX-14-Knight-Fortress-Beyblade-Shop.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/starter-knight-fortress-gv8-70un/",
     "image_source": "https://beycommunity.com/pt/x/products/starter-knight-fortress-gv8-70un/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-knight-fortress-gv8-70un/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-knight-fortress-gv8-70un/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "ta-cx-15",
@@ -1252,7 +1438,9 @@
     "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Takara-Tomy-Beyblade-CX-15-Ragna-Rage-FE4-55Y-Beyblade-Shop.jpg?width=3840&quality=75",
     "type_source": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/",
     "image_source": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "ta-cx-16",
@@ -1264,7 +1452,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ta-cx-17",
@@ -1276,7 +1466,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-cx-18",
@@ -1288,7 +1480,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-cx-19",
@@ -1300,7 +1494,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Random Booster"
   },
   {
     "id": "ta-cx-20",
@@ -1312,7 +1508,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "",
+    "product_type": "Set",
+    "product_format": "Set"
   },
   {
     "id": "ha-f9580",
@@ -1324,7 +1522,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-f9581",
@@ -1336,7 +1536,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-f9582",
@@ -1348,7 +1550,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-f9583",
@@ -1360,7 +1564,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0184",
@@ -1372,7 +1578,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0193",
@@ -1384,7 +1592,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1536",
@@ -1396,7 +1606,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1537",
@@ -1408,7 +1620,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1538",
@@ -1420,7 +1634,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1539",
@@ -1432,7 +1648,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1673",
@@ -1444,7 +1662,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1674",
@@ -1456,7 +1676,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1675",
@@ -1468,7 +1690,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1676",
@@ -1480,7 +1704,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1751",
@@ -1492,7 +1718,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1752",
@@ -1504,7 +1732,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2738",
@@ -1516,7 +1746,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2739",
@@ -1528,7 +1760,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2740",
@@ -1540,7 +1774,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1677",
@@ -1552,7 +1788,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1678",
@@ -1564,7 +1802,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1679",
@@ -1576,7 +1816,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1680",
@@ -1588,7 +1830,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1681",
@@ -1600,7 +1844,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1682",
@@ -1612,7 +1858,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1683",
@@ -1624,7 +1872,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1684",
@@ -1636,7 +1886,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2746",
@@ -1648,7 +1900,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2747",
@@ -1660,7 +1914,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2748",
@@ -1672,7 +1928,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2742",
@@ -1684,7 +1942,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2745",
@@ -1696,7 +1956,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2750",
@@ -1708,7 +1970,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2752",
@@ -1720,7 +1984,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g3497",
@@ -1732,7 +1998,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4561",
@@ -1744,7 +2012,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4562",
@@ -1756,7 +2026,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4563",
@@ -1768,7 +2040,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4564",
@@ -1780,7 +2054,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4565",
@@ -1792,7 +2068,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4566",
@@ -1804,7 +2082,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4567",
@@ -1816,7 +2096,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4568",
@@ -1828,7 +2110,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4569",
@@ -1840,7 +2124,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4570",
@@ -1852,7 +2138,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4571",
@@ -1864,7 +2152,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4572",
@@ -1876,7 +2166,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4678",
@@ -1888,7 +2180,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4679",
@@ -1900,7 +2194,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g4711",
@@ -1912,7 +2208,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0188",
@@ -1924,7 +2222,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0192",
@@ -1936,7 +2236,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0194",
@@ -1948,7 +2250,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0195",
@@ -1960,7 +2264,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0283",
@@ -1972,7 +2278,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0284",
@@ -1984,7 +2292,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0285",
@@ -1996,7 +2306,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g0286",
@@ -2008,7 +2320,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1530",
@@ -2020,7 +2334,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1531",
@@ -2032,7 +2348,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1533",
@@ -2044,7 +2362,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1534",
@@ -2056,7 +2376,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1669",
@@ -2068,7 +2390,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1670",
@@ -2080,7 +2404,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1671",
@@ -2092,7 +2418,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1754",
@@ -2104,7 +2432,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1755",
@@ -2116,7 +2446,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g1756",
@@ -2128,7 +2460,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2731",
@@ -2140,7 +2474,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2732",
@@ -2152,7 +2488,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2733",
@@ -2164,7 +2502,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2734",
@@ -2176,7 +2516,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2735",
@@ -2188,7 +2530,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2736",
@@ -2200,7 +2544,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g2737",
@@ -2212,7 +2558,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g3392",
@@ -2224,7 +2572,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "ha-g3611",
@@ -2236,7 +2586,9 @@
     "type": "Por confirmar",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Hasbro)",
-    "image": ""
+    "image": "",
+    "product_type": "Beyblade",
+    "product_format": "Unknown"
   },
   {
     "id": "hb-f9324",
@@ -2249,7 +2601,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/soar-phoenix/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/soar-phoenix/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/soar-phoenix/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "hb-f9588",
@@ -2262,7 +2616,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/set-combat-xtreme/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/set-combat-xtreme/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/set-combat-xtreme/",
+    "product_type": "Set",
+    "product_format": "Battle Set"
   },
   {
     "id": "hb-g0190",
@@ -2275,7 +2631,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/knifeshinobi-keelshark/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/knifeshinobi-keelshark/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/knifeshinobi-keelshark/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g0196",
@@ -2288,7 +2646,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/chainincendio-arrowwizard/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/chainincendio-arrowwizard/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/chainincendio-arrowwizard/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g0197",
@@ -2301,7 +2661,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/tail-viper/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/tail-viper/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/tail-viper/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g0198",
@@ -2314,7 +2676,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/yellkong-helmknight/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/yellkong-helmknight/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/yellkong-helmknight/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g0199",
@@ -2327,7 +2691,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/bite-croc-sting-unicorn/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/bite-croc-sting-unicorn/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/bite-croc-sting-unicorn/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g0282",
@@ -2340,7 +2706,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/gale-wyvern-tail-viper/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/gale-wyvern-tail-viper/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/gale-wyvern-tail-viper/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g0440",
@@ -2353,7 +2721,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/winder-launcher/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/winder-launcher/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/winder-launcher/",
+    "product_type": "Launcher",
+    "product_format": "Individual"
   },
   {
     "id": "hb-g0841",
@@ -2366,7 +2736,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/arene-mobile/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/arene-mobile/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/arene-mobile/",
+    "product_type": "Stadium",
+    "product_format": "Individual"
   },
   {
     "id": "hb-g1491",
@@ -2379,7 +2751,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/cobalt-dragoon-deluxe-string-launcher-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/cobalt-dragoon-deluxe-string-launcher-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/cobalt-dragoon-deluxe-string-launcher-set/",
+    "product_type": "Review",
+    "product_format": "Starter"
   },
   {
     "id": "hb-g1542",
@@ -2392,7 +2766,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/beat-tyranno-knife-shinobi/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/beat-tyranno-knife-shinobi/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/beat-tyranno-knife-shinobi/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g1543",
@@ -2405,7 +2781,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/gale-wyvern-sword-dran/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/gale-wyvern-sword-dran/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/gale-wyvern-sword-dran/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g1685",
@@ -2418,7 +2796,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/cowl-sphinx-crest-leon/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/cowl-sphinx-crest-leon/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/cowl-sphinx-crest-leon/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g1686",
@@ -2431,7 +2811,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/gill-shark-pearl-tiger/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/gill-shark-pearl-tiger/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/gill-shark-pearl-tiger/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g1687",
@@ -2444,7 +2826,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/circle-ghost-chain-incendio/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/circle-ghost-chain-incendio/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/circle-ghost-chain-incendio/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g1688",
@@ -2457,7 +2841,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/tackle-goat/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/tackle-goat/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/tackle-goat/",
+    "product_type": "Review",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g2754",
@@ -2470,7 +2856,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/calibur-samurai-obsidian-shell/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/calibur-samurai-obsidian-shell/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/calibur-samurai-obsidian-shell/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g2763",
@@ -2483,7 +2871,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/brace-triceratops-dagger-dran/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/brace-triceratops-dagger-dran/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/brace-triceratops-dagger-dran/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g2951",
@@ -2496,7 +2886,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/deluxe-string-launcher-2-pack/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/deluxe-string-launcher-2-pack/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/deluxe-string-launcher-2-pack/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g3083",
@@ -2509,7 +2901,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/bite-croc-deluxe-string-launcher-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/bite-croc-deluxe-string-launcher-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/bite-croc-deluxe-string-launcher-set/",
+    "product_type": "Review",
+    "product_format": "Starter"
   },
   {
     "id": "hb-g0842",
@@ -2522,7 +2916,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/drop-attack/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/drop-attack/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/drop-attack/",
+    "product_type": "Set",
+    "product_format": "Battle Set"
   },
   {
     "id": "hb-g1862",
@@ -2535,7 +2931,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/victory-grip-launcher-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/victory-grip-launcher-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/victory-grip-launcher-set/",
+    "product_type": "Review",
+    "product_format": "Starter"
   },
   {
     "id": "hb-g1940",
@@ -2548,7 +2946,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/sneak-attack-battle-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/sneak-attack-battle-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/sneak-attack-battle-set/",
+    "product_type": "Set",
+    "product_format": "Battle Set"
   },
   {
     "id": "hb-g2755",
@@ -2561,7 +2961,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/circle-ghost-hack-viking/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/circle-ghost-hack-viking/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/circle-ghost-hack-viking/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g2758",
@@ -2574,7 +2976,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/spear-scorpio-tail-viper-dual-pack/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/spear-scorpio-tail-viper-dual-pack/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/spear-scorpio-tail-viper-dual-pack/",
+    "product_type": "Set",
+    "product_format": "Deck Set"
   },
   {
     "id": "hb-g2759",
@@ -2587,7 +2991,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/clamp-crab-crest-leon/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/clamp-crab-crest-leon/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/clamp-crab-crest-leon/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g2762",
@@ -2600,7 +3006,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/coil-orochi-pearl-tiger/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/coil-orochi-pearl-tiger/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/coil-orochi-pearl-tiger/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g3393",
@@ -2613,7 +3021,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/yggdrasil-team-pack/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/yggdrasil-team-pack/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/yggdrasil-team-pack/",
+    "product_type": "Set",
+    "product_format": "Deck Set"
   },
   {
     "id": "hb-g3491",
@@ -2626,7 +3036,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/meteoroid-dragoon-deluxe-string-launcher-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/meteoroid-dragoon-deluxe-string-launcher-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/meteoroid-dragoon-deluxe-string-launcher-set/",
+    "product_type": "Review",
+    "product_format": "Starter"
   },
   {
     "id": "hb-g3745",
@@ -2639,7 +3051,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/infinity-rail-battle-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/infinity-rail-battle-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/infinity-rail-battle-set/",
+    "product_type": "Set",
+    "product_format": "Battle Set"
   },
   {
     "id": "hb-g2350",
@@ -2652,7 +3066,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/clip-rip-launcher-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/clip-rip-launcher-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/clip-rip-launcher-set/",
+    "product_type": "Review",
+    "product_format": "Starter"
   },
   {
     "id": "hb-g3028",
@@ -2665,7 +3081,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/x-treme-battlers-pack/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/x-treme-battlers-pack/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/x-treme-battlers-pack/",
+    "product_type": "Set",
+    "product_format": "Deck Set"
   },
   {
     "id": "hb-g4706",
@@ -2678,7 +3096,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/lightning-hunters-multipack/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/lightning-hunters-multipack/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/lightning-hunters-multipack/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-f9584",
@@ -2691,7 +3111,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-rouge/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "hb-f9585",
@@ -2704,7 +3126,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/dranzer-spiral-green-version/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-green-version/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-green-version/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g1842",
@@ -2717,7 +3141,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/dranzer-spiral-3-80t-blue-version-hasbro/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-3-80t-blue-version-hasbro/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/dranzer-spiral-3-80t-blue-version-hasbro/",
+    "product_type": "Beyblade",
+    "product_format": "Starter"
   },
   {
     "id": "hb-g1843",
@@ -2730,7 +3156,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/driger-slash-4-80p-hasbro/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/driger-slash-4-80p-hasbro/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/driger-slash-4-80p-hasbro/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "hb-g2218",
@@ -2743,7 +3171,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/draciel-shield-7-60d/",
+    "product_type": "Beyblade",
+    "product_format": "Booster"
   },
   {
     "id": "hb-f9589",
@@ -2756,7 +3186,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/mandalorian-vs-moffgideon/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/mandalorian-vs-moffgideon/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/mandalorian-vs-moffgideon/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g0287",
@@ -2769,7 +3201,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/ironman-vs-thanos/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/ironman-vs-thanos/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/ironman-vs-thanos/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g0288",
@@ -2782,7 +3216,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/spiderman-vs-venom/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/spiderman-vs-venom/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/spiderman-vs-venom/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g0290",
@@ -2795,7 +3231,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/lukeskywalker-vs-darthvader/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/lukeskywalker-vs-darthvader/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/lukeskywalker-vs-darthvader/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g0352",
@@ -2808,7 +3246,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/optimus-primal-starscream/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/optimus-primal-starscream/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/optimus-primal-starscream/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g0353",
@@ -2821,7 +3261,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/beyblade-x-transformers-prime/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/beyblade-x-transformers-prime/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/beyblade-x-transformers-prime/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1690",
@@ -2834,7 +3276,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/captainamerica-vs-redhulk/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/captainamerica-vs-redhulk/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/captainamerica-vs-redhulk/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1691",
@@ -2847,7 +3291,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/miles-morales-vs-green-gobelin/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/miles-morales-vs-green-gobelin/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/miles-morales-vs-green-gobelin/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1692",
@@ -2860,7 +3306,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/bumblebee-vs-shockwave/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/bumblebee-vs-shockwave/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/bumblebee-vs-shockwave/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1694",
@@ -2873,7 +3321,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/obiwankenobi-vs-generalgrievous/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/obiwankenobi-vs-generalgrievous/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/obiwankenobi-vs-generalgrievous/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1695",
@@ -2886,7 +3336,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/chewbacca-vs-stormtrooper/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/chewbacca-vs-stormtrooper/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/chewbacca-vs-stormtrooper/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1898",
@@ -2899,7 +3351,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/t-rex-vs-mosasaurus/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/t-rex-vs-mosasaurus/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/t-rex-vs-mosasaurus/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g1899",
@@ -2912,7 +3366,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/spinosaurus-vs-quetzalcoatlus/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/spinosaurus-vs-quetzalcoatlus/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/spinosaurus-vs-quetzalcoatlus/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g3061",
@@ -2925,7 +3381,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/grogu-vs-snowtrooper/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/grogu-vs-snowtrooper/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/grogu-vs-snowtrooper/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g3063",
@@ -2938,7 +3396,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/mister-fantastic-vs-doctor-doom/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/mister-fantastic-vs-doctor-doom/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/mister-fantastic-vs-doctor-doom/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g3064",
@@ -2951,7 +3411,9 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/spiderman-vs-hulk/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/spiderman-vs-hulk/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/spiderman-vs-hulk/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   },
   {
     "id": "hb-g3797",
@@ -2964,6 +3426,8 @@
     "date": "",
     "source": "https://beycommunity.com/pt/x/products/optimus-prime-and-bumblebee-multipack-set/",
     "image": "",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/optimus-prime-and-bumblebee-multipack-set/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/optimus-prime-and-bumblebee-multipack-set/",
+    "product_type": "Set",
+    "product_format": "Multipack"
   }
 ]
