@@ -6,10 +6,12 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Attack",
     "date": "2023-07-15",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": "https://japanwithlovestore.com/cdn/shop/files/Takara-Tomy-Beyblade-X-Beyblade-X-Bx01-Starter-Dran-Sword-360F-4904810910381-1.jpg?v=1717056881&width=1100"
+    "image": "https://japanwithlovestore.com/cdn/shop/files/Takara-Tomy-Beyblade-X-Beyblade-X-Bx01-Starter-Dran-Sword-360F-4904810910381-1.jpg?v=1717056881&width=1100",
+    "type_source": "https://beyblade.fandom.com/wiki/DranSword_3-60F",
+    "wiki_url": "https://beyblade.fandom.com/wiki/DranSword_3-60F"
   },
   {
     "id": "ta-bx-02",
