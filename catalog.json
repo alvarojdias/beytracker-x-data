@@ -20,13 +20,14 @@
     "brand": "Takara Tomy",
     "line": "BX",
     "category": "Beyblade",
-    "type": "Stamina",
+    "type": "Balance",
     "date": "2023-07-15",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-BX-02-Beyblade-Shop.jpg?v=1686494980&width=3840&quality=75",
-    "type_source": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/",
+    "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/BX-02-Hells-Scythe-Beyblade-Shop_jpg-74764a-750.jpg?width=256&quality=75",
+    "type_source": "https://beyblade.fandom.com/wiki/HellsScythe_4-60T",
     "image_source": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/",
-    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/"
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/starter-hells-scythe-4-60t/",
+    "package_image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Beyblade-BX-02-Beyblade-Shop.jpg?v=1686494980&width=3840&quality=75"
   },
   {
     "id": "ta-bx-03",
@@ -1183,10 +1184,13 @@
     "brand": "Takara Tomy",
     "line": "CX",
     "category": "Beyblade",
-    "type": "Por confirmar",
+    "type": "Stamina",
     "date": "",
     "source": "https://beyblade.fandom.com/wiki/List_of_Beyblade_X_products_(Takara_Tomy)",
-    "image": ""
+    "image": "https://cdn.shopify.com/s/files/1/0257/5410/7976/files/Takara-Tomy-Beyblade-CX-15-Ragna-Rage-FE4-55Y-Beyblade-Shop.jpg?width=3840&quality=75",
+    "type_source": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/",
+    "image_source": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/",
+    "beycommunity_url": "https://beycommunity.com/pt/x/products/booster-ragnarage-fe4-55y/"
   },
   {
     "id": "ta-cx-16",
