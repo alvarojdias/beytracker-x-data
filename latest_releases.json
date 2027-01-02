@@ -1,0 +1,31 @@
+{
+  "source": "https://beyblade.phstudy.org/data/main.en-US.json",
+  "updated_at": "2027-01-02T14:27:29Z",
+  "items": [
+    {
+      "key": "SR-PRD-073741-00",
+      "name": "UX22_VanishLuciferWW",
+      "release_at": "2026-12-25T15:00:00.000Z"
+    },
+    {
+      "key": "SR-PRD-077602-01",
+      "name": "BX55_HorusShutter3-85MO",
+      "release_at": "2026-12-25T15:00:00.000Z"
+    },
+    {
+      "key": "SR-PRD-077602-02",
+      "name": "BX55_HorusShatter1-60BS",
+      "release_at": "2026-12-25T15:00:00.000Z"
+    },
+    {
+      "key": "SR-PRD-077602-03",
+      "name": "BX55_LeonFangT9-65HT",
+      "release_at": "2026-12-25T15:00:00.000Z"
+    },
+    {
+      "key": "SR-PRD-077602-04",
+      "name": "BX55_FoxBlastR6-70A",
+      "release_at": "2026-12-25T15:00:00.000Z"
+    }
+  ]
+}
